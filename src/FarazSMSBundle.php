@@ -20,6 +20,15 @@ use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
  */
 final class FarazSMSBundle extends AbstractBundle
 {
+    /**
+     * Pin the extension alias.
+     *
+     * Without this, Symfony derives it from the class name and you end up
+     * configuring the bundle under `faraz_sms:` — not the `farazsms:` key
+     * the documentation has always shown.
+     */
+    protected string $extensionAlias = 'farazsms';
+
     public function configure(DefinitionConfigurator $definition): void
     {
         $definition->rootNode()

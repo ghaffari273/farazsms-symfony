@@ -6,7 +6,10 @@
 - https://iranpayamak.com
 
 Symfony bundle that autowires the [`farazsms/php`](https://farazsms.com) client into your
-application, configured from environment variables. Supports Symfony 6 & 7 and PHP >= 8.1.
+application, configured from environment variables. Supports Symfony 6.1+, 7 & 8 · PHP 8.1+.
+
+> Composer resolves against the PHP you run: Symfony 6.1–6.4 needs PHP 8.1+, Symfony 7 needs 8.2+, Symfony 8 needs 8.4+.
+> Symfony 6.0 is not supported — this bundle builds on `AbstractBundle`, added in 6.1.
 
 ## Installation
 
