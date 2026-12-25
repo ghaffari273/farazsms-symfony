@@ -39,7 +39,7 @@ final class FarazSMSBundle extends AbstractBundle
                     ->info('Faraz SMS API key.')
                 ->end()
                 ->scalarNode('base_url')
-                    ->defaultValue('https://api.iranpayamak.com')
+                    ->defaultValue('https://api.farazsms.com')
                     ->cannotBeEmpty()
                     ->info('Faraz SMS API base URL.')
                 ->end()

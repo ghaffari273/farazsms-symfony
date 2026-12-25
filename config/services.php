@@ -23,7 +23,7 @@ return static function ($container): void {
         ->set(FarazSMS::class)
         ->args([
             '%env(FARAZSMS_API_KEY)%',
-            '%env(default:https://api.iranpayamak.com:FARAZSMS_BASE_URL)%',
+            '%env(default:https://api.farazsms.com:FARAZSMS_BASE_URL)%',
         ])
         ->public();
 
