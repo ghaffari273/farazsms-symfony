@@ -1,9 +1,9 @@
 # farazsms/symfony-bundle
 
-**FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک)**
+**Faraz SMS (فراز اس ام اس)**
 
 - https://farazsms.com
-- https://iranpayamak.com
+- https://docs.farazsms.com
 
 Symfony bundle that autowires the [`farazsms/php`](https://farazsms.com) client into your
 application, configured from environment variables. Supports Symfony 6.1+, 7 & 8 · PHP 8.1+.
@@ -43,6 +43,8 @@ Set the API key in your `.env`:
 ```dotenv
 FARAZSMS_API_KEY=your-api-key-here
 ```
+
+API reference: [https://docs.farazsms.com](https://docs.farazsms.com)
 
 ## Usage
 

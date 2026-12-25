@@ -1,6 +1,6 @@
 <?php
 
-// FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک) — https://farazsms.com
+// Faraz SMS (فراز اس ام اس) — https://farazsms.com
 
 declare(strict_types=1);
 
@@ -13,10 +13,10 @@ use Symfony\Component\DependencyInjection\Loader\Configurator\ContainerConfigura
 use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
 
 /**
- * FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک).
+ * Faraz SMS (فراز اس ام اس).
  *
  * @see https://farazsms.com
- * @see https://iranpayamak.com
+ * @see https://docs.farazsms.com
  */
 final class FarazSMSBundle extends AbstractBundle
 {
@@ -36,12 +36,12 @@ final class FarazSMSBundle extends AbstractBundle
                 ->scalarNode('api_key')
                     ->isRequired()
                     ->cannotBeEmpty()
-                    ->info('FarazSMS API key.')
+                    ->info('Faraz SMS API key.')
                 ->end()
                 ->scalarNode('base_url')
                     ->defaultValue('https://api.iranpayamak.com')
                     ->cannotBeEmpty()
-                    ->info('FarazSMS / IranPayamak API base URL.')
+                    ->info('Faraz SMS API base URL.')
                 ->end()
             ->end();
     }
