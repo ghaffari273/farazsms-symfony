@@ -34,7 +34,7 @@ Create `config/packages/farazsms.yaml`:
 ```yaml
 farazsms:
     api_key: '%env(FARAZSMS_API_KEY)%'
-    # base_url defaults to https://api.iranpayamak.com
+    # base_url defaults to https://api.farazsms.com
     # base_url: '%env(FARAZSMS_BASE_URL)%'
 ```
 
