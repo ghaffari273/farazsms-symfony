@@ -1,16 +1,20 @@
 {
     "name": "farazsms/symfony-bundle",
     "type": "symfony-bundle",
-    "description": "Symfony bundle for FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک) — https://farazsms.com. Autowire the FarazSMS client, configured from env.",
-    "keywords": ["farazsms", "iranpayamak", "symfony", "sms"],
+    "description": "Symfony bundle for Faraz SMS (فراز اس ام اس) — https://farazsms.com. Autowire the FarazSMS client, configured from env.",
+    "keywords": ["farazsms", "symfony", "sms"],
     "homepage": "https://farazsms.com",
     "license": "MIT",
     "authors": [
         {
-            "name": "FarazSMS",
+            "name": "Faraz SMS",
             "homepage": "https://farazsms.com"
         }
     ],
+    "support": {
+        "docs": "https://docs.farazsms.com",
+        "source": "https://github.com/ghaffari273/farazsms-symfony"
+    },
     "require": {
         "php": ">=8.1",
         "farazsms/php": "^1.0",
